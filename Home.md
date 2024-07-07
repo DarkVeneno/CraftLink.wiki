@@ -42,7 +42,7 @@ The Search Bar, definitely not inspired by Mac's Spotlight or Powertoys Run, is 
 
 ### Technical information
 
-* The browser window is made possible my the amazing [[Modrinth]](https://github.com/montoyo/mcef) mod.
+* The browser window is made possible my the amazing [MCEF](https://github.com/montoyo/mcef) mod.
 * The UI is mostly powered by the amazing [owo-lib](https://github.com/wisp-forest/owo-lib) mod and regular custom vanilla/fabric UI.
 * The config is powered by the amazing [MidnightLib](https://github.com/TeamMidnightDust/MidnightLib) mod.
 * (Very technical information) Yes, they're all amazing.
