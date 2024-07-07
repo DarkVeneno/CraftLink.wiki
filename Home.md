@@ -21,7 +21,7 @@ This is the first and main screen that the mod adds. It includes the browser vie
 * Pressing [Control + H] will return to the (H)ome page (This page is configurable).
 * Pressing [Control + R] will (R)refresh the page.
 * Pressing [Control + Space] will open the Search Bar inside the browser window (only difference between the two search bars is the background). More on the Search Bar on the next section.
-* Pressing [Control + S] will open the configuration screen Basically, (S)settings.
+* Pressing [Control + S] will open the configuration screen. Basically, (S)settings. You can also use ModMenu - CraftLink has built-in support.
 * Pressing [Control + Shift] will hide the browser viewport and show a window will the controls. This is the help window.
 * Pressing [Control + Shift + S] will take the current URL on the browser and search it on the set search engine - by default Google (which is configurable).
 
@@ -39,3 +39,12 @@ The Search Bar, definitely not inspired by Mac's Spotlight or Powertoys Run, is 
 * The default search engines are Google, Bing, Yahoo, DuckDuckGo, Ecosia, and Ask. Why these? Well, I searched "top search engines".
 * If for some reason the one you want isn't there, or you want a custom home page, this is configurable.
 * The mod includes an easter egg on the config screen. :)
+
+### Technical information
+
+* The browser window is made possible my the amazing [[Modrinth]](https://github.com/montoyo/mcef) mod.
+* The UI is mostly powered by the amazing [owo-lib](https://github.com/wisp-forest/owo-lib) mod and regular custom vanilla/fabric UI.
+* The config is powered by the amazing [MidnightLib](https://github.com/TeamMidnightDust/MidnightLib) mod.
+* (Very technical information) Yes, they're all amazing.
+* The mod logic is made by me (I had to make _something_)
+
