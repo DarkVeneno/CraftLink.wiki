@@ -15,6 +15,7 @@ First of all, the mod adds two key bindings, [B] to open the (B)rowser, and [Bac
 This is the first and main screen that the mod adds. It includes the browser viewport, and initially it will be the only thing you see, to maintain simplicity and minimalism.
 ### Keyboard shortcuts
 * **If activated in the config**, pressing [Control] will reveal the main shortcuts.
+* **If activated in the config**, a "Loading..." text will be displayed on the top left corner of the screen when the browser is loading a page.
 * You can zoom in and out with [Control + Scroll]. This **keeps resolution** and **amplifies the elements** on the page (if zooming in). The default zoom level is 0. It can be negative (for zooming out) or positive (for zooming in).
 * You can also _scale_ the viewport with [Control + Up Arrow] and [Control + Down Arrow]. This will **change resolution** and **amplify the elements** on the page (if increasing the scale factor). The default scale factor is 100%, and it is configurable (1.0 in the config). Note: I know that scaling up should increase resolution, but it decreases it, because the name stems from the effect it has on the elements in the viewport. Doesn't make sense at first, but when you're using it it's more intuitive.
 > Overall, I recommend zooming and not scaling. But if there are cases where it could be useful, it's there.
